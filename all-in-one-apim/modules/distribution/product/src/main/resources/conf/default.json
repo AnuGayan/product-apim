@@ -225,7 +225,7 @@
   "identity_mgt.user_self_registration.allow_self_registration": true,
   "identity_mgt.user_self_registration.lock_on_creation": false,
   "identity_mgt.password_reset_email.enable_password_reset_email": true,
-  "resource_access_control.default_access_allow": true,
+  "resource_access_control.default_access_allow": false,
   "oauth.prompt_consent": true,
   "transport.binary.receiver.sslPort": "9711",
   "transport.binary.receiver.tcpPort": "9611",
@@ -366,6 +366,7 @@
   "static_configuration.versioning_tags.enable": false,
   "static_configuration.versioning_ratings.enable": false,
   "version_resources.on_change": false,
+  "tenant_context.session_manager": "org.wso2.carbon.webapp.mgt.CarbonTomcatSessionManager",
   "tenant_context.rewrite.webapps": [
     "/api/identity/user/v1.0/",
     "/api/identity/consent-mgt/v1.0/",
@@ -382,7 +383,8 @@
     "/api/users/v2/me/webauthn",
     "/api/",
     "/user-portal/",
-    "/keymanager-operations/"
+    "/keymanager-operations/",
+    "/authenticationendpoint/"
   ],
   "resource.access_control": [
     {
@@ -596,6 +598,7 @@
   "apim.basic_authenticator.max_active": "100",
   "apim.basic_authenticator.max_wait_millis": "30000",
   "apim.mcp.enable": true,
+  "apim.mediation.enable_secure_xml_processing": true,
   "apim.devportal.mode": "HYBRID",
   "admin_service.deny_list": [
     "ClassMediatorAdmin",
